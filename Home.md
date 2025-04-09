@@ -1,6 +1,4 @@
-Welcome to the Clio Ai wiki!
-# Clio AI Software Manual
-
+# Welcome to the Clio Ai wiki!
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Installation](#installation)
