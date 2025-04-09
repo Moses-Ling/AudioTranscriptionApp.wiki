@@ -1,5 +1,4 @@
-Welcome to the AudioTranscriptionApp wiki!
-
+Welcome to the Clio Ai wiki!
 # Clio AI Software Manual
 
 ## Table of Contents
